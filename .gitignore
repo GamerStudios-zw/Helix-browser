@@ -1,0 +1,9 @@
+/build/
+/build-vs/
+/build-local/
+/build-local2/
+/external/webview2-sdk/
+/.vs/
+*.vcxproj
+*.vcxproj.filters
+*.sln
